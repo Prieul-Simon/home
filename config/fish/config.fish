@@ -55,6 +55,11 @@ if status is-interactive
     # set -x _ZO_RESOLVE_SYMLINKS '1' # if '1', z will resolve symlinks before adding directories to the database
     zoxide init --cmd cd fish | source
 
+    # mise
+    if command -q mise
+        mise activate fish | source # added by https://mise.run/fish
+    end
+
     ## End of this file : Starship prompt (https://starship.rs/)
     set -x STARSHIP_CONFIG "$HOME/utils/config/starship/starship.toml"
     starship init fish | source

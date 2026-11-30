@@ -1,0 +1,16 @@
+function help.mise() {
+    echo "mise (https://mise.jdx.dev)"
+    echo "  > cd ~/tmp"
+    echo "  > mise use --global java@27"
+    echo "  > bat ~/.config.mise/config.toml"
+    echo ""
+    echo "  > cd my/java/project/repository/"
+    echo "  > mise ls-remote java | rg '^11'"
+    echo "  > mise use java@11 --pin --dry-run"
+    echo "  > mise use java@11 --pin                        # write mise.toml"
+    echo "  > mise lock                                     # write mise.lock"
+    echo "  > mise install                                  # read mise.toml and install declared tools"
+    echo ""
+    echo "  > mise shell java@21                            # temporary use Java 21"
+    echo "  > mise shell --unset --all"
+}
