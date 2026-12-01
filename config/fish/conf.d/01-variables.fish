@@ -46,6 +46,12 @@ set -x GNUPGHOME $XDG_DATA_HOME/gnupg
 # Docker
 set -gx DOCKER_CONFIG $XDG_CONFIG_HOME/docker
 
+## Pi
+set -x PI_CODING_AGENT_DIR $XDG_CONFIG_HOME/pi/agent
+set -x PI_CODING_AGENT_SESSION_DIR $XDG_DATA_HOME/pi/sessions
+# set -x PI_OFFLINE 1
+# set -x PI_SKIP_VERSION_CHECK 1
+
 ## Others
 # set -x CAPACITOR_ANDROID_STUDIO_PATH "/home/simon/programs/android-studio-2024/bin/studio.sh"
 set -x EDITOR nano

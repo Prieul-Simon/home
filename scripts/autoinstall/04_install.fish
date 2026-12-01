@@ -193,7 +193,13 @@ wget -O fastfetch.deb https://github.com/fastfetch-cli/fastfetch/releases/downlo
 chmod +x fastfetch.deb
 sudo apt install --yes ./fastfetch.deb
 
-## 19) Others
+## 19) Pi.dev
+echo ''
+echo 'Preparing Pi.dev config symlinks...'
+ln -s --verbose $HOME/utils/config/pi $HOME/.config/
+echp 'if you want to install Pi.dev, install it manually from https://pi.dev'
+
+## 79) Others
 echo ''
 echo 'Installing pokemonsay...'
 git clone https://github.com/Prieul-Simon/pokemonsay.git $PART_DEV_PATH/pokemonsay
@@ -207,13 +213,13 @@ echo ''
 echo 'Creating symbolic links towards config...'
 ln -s --verbose $HOME/utils/config/leaf $HOME/.config/ # bind leaf conf directory from this git repo to the expected location
 
-## 20) Install interactive stuff
+## 80) Install interactive stuff
 echo ''
 echo 'Installing utilities for interactive (fish and bash)...'
 # need to launch it with bash and not fish !
 bash $HOME/utils/scripts/autoinstall/05_bun_setups.bash
 
-## 21) COSMIC
+## 81) COSMIC
 if test "$XDG_SESSION_DESKTOP" = "COSMIC"
     echo ''
     echo 'COSMIC detected! Trying to link my shared COSMIC configuration files: '

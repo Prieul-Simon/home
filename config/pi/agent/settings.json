@@ -1,0 +1,24 @@
+{
+  "lastChangelogVersion": "1.7.0",
+  "defaultProvider": "mistral",
+  "defaultModel": "mistral-medium-latest",
+  "showHardwareCursor": false,
+  "editorPaddingX": 3,
+  "outputPad": 0,
+  "autocompleteMaxVisible": 10,
+  "terminal": {
+    "showTerminalProgress": true
+  },
+  "steeringMode": "one-at-a-time",
+  "transport": "auto",
+  "tuiMode": "fullscreen",
+  "theme": "system",
+  "images": {
+    "blockImages": true
+  },
+  "markdown": {
+    "mermaid": "streaming"
+  },
+  "doubleEscapeAction": "tree",
+  "hideThinkingBlock": true
+}

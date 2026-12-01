@@ -55,6 +55,10 @@ export GNUPGHOME="$XDG_DATA_HOME/gnupg"
 # Docker
 export DOCKER_CONFIG="$XDG_CONFIG_HOME"/docker
 
+## Pi
+export PI_CODING_AGENT_DIR="$XDG_CONFIG_HOME/pi/agent"
+export PI_CODING_AGENT_SESSION_DIR="$XDG_DATA_HOME/pi/sessions"
+
 # Others
 # export CAPACITOR_ANDROID_STUDIO_PATH="/home/simon/programs/android-studio-2024/bin/studio.sh"
 export EDITOR="nano"
