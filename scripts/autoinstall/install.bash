@@ -20,8 +20,16 @@ if [ -z "$PART_DATA_PATH" ]; then
     echo 'Error: PART_DATA_PATH is empty'
     exit 1
 fi
+if [ ! -d "$PART_DATA_PATH" ]; then
+    echo "Error: '$PART_DATA_PATH' is not an existing directory"
+    exit 1
+fi
+if [ ! -w "$PART_DATA_PATH" ]; then
+    echo "Error: '$PART_DATA_PATH' is not writable"
+    exit 1
+fi
 export PART_DATA_PATH
-echo "the partition is: $PART_DATA_PATH"
+echo "PART_DATA_PATH is: $PART_DATA_PATH"
 mkdir --verbose --parents $PART_DATA_PATH/pbin/_all
 mkdir --verbose --parents $PART_DATA_PATH/pdata
 mkdir --verbose --parents $PART_DATA_PATH/assets/fonts
