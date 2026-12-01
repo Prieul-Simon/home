@@ -1,4 +1,4 @@
-#!/bin/env fish
+#!/usr/bin/env fish
 
 ## 11) tmux
 echo ''
@@ -216,7 +216,7 @@ bash $HOME/utils/scripts/autoinstall/05_bun_setups.bash
 ## 21) COSMIC
 if test "$XDG_SESSION_DESKTOP" = "COSMIC"
     echo ''
-    echo 'COMSIC detected! Trying to link my shared COSMIC configuration files: '
+    echo 'COSMIC detected! Trying to link my shared COSMIC configuration files: '
     for dir_name in 'com.system76.CosmicSettings.Shortcuts' 'com.system76.CosmicPanel.Dock' 'com.system76.CosmicPanel.Panel'
         rm -rf --verbose $HOME/.config/cosmic/$dir_name/v1
         # TODO when v2 etc. will exist, adapt this script
@@ -225,7 +225,7 @@ if test "$XDG_SESSION_DESKTOP" = "COSMIC"
         # bind COSMIC conf directory from this git repo to the expected location
         ln -s --verbose $HOME/utils/config/cosmic/$dir_name $HOME/.config/cosmic/
     end
-    echo 'COMSIC configured, you may need to relogin to avoid graphical issues'
+    echo 'COSMIC configured, you may need to relogin to avoid graphical issues'
 end
 
 ## 99) End
@@ -234,7 +234,7 @@ echo 'End of installation: trying running fastfetch: '
 nvm use default
 fastfetch
 echo ''
-echo "End of 02_install.fish !"
+echo "End of 04_install.fish !"
 echo "Don't forget to test if ghostty, tmux, bash & fish shells work as expected"
 echo "You should also check the current folder and remove some files if they were not properly deleted"
 echo "For authenticating to GitHub, run 'gh auth'"

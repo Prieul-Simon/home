@@ -42,7 +42,7 @@ git config --list
 ## 2) apt upgrade & add gh
 echo ''
 echo 'apt upgrade...'
-sudo sudo apt update && apt list --upgradable && sudo apt upgrade -y
+sudo apt update && apt list --upgradable && sudo apt upgrade -y
 echo ''
 echo 'Installing gh through apt...'
 sudo apt install --yes gh
