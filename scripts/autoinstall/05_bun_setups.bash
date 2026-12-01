@@ -1,4 +1,5 @@
 #!/bin/bash
+set -o errexit nounset pipefail
 
 # Change working directory
 cd $HOME/utils/scripts/bun/

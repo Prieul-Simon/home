@@ -1,4 +1,5 @@
 #!/bin/bash
+set -o errexit nounset pipefail
 
 SECONDS=0
 echo 'Start autoinstall'
