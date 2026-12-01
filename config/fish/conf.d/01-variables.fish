@@ -24,6 +24,7 @@ set PATH $DATA_PATH/pbin/_all $PATH
 # bun
 set -x BUN_INSTALL $XDG_DATA_HOME/bun
 set PATH $BUN_INSTALL/bin $PATH
+set -x BUN_INSTALL_CACHE_DIR $XDG_DATA_HOME/bun/install/cache
 
 # nvm
 set -x NVM_DIR $XDG_CONFIG_HOME/nvm

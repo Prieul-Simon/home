@@ -1,0 +1,3 @@
+[install.cache]
+# the directory to use for the cache
+dir = "~/.local/share/bun/install/cache"

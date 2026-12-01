@@ -106,6 +106,7 @@ echo 'source "$HOME/utils/config/bash/bash_aliases/importme.bash_aliases.bash"' 
 echo ''
 echo 'Installing bun...'
 export BUN_INSTALL="$HOME/.local/share/bun"
+ln -s --verbose $HOME/utils/config/bun/.bunfig.toml $XDG_CONFIG_HOME/.bunfig.toml
 curl -fsSL https://bun.sh/install | bash
 # install some packages globally
 # run in another subprocess for sourcing

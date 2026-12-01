@@ -37,6 +37,12 @@ PS1=$PS1'\[\e[91m\]$(__git_ps1 "(%s) ")\[\e[00m\]'
 # Git completion
 source "$HOME/utils/config/bash/bashrc/git/current/git-completion.bash"
 
+# bun
+# BUN_INSTALL => already in ~/.bashrc
+export BUN_INSTALL_CACHE_DIR="$XDG_DATA_HOME/bun/install/cache"
+
+# nvm
+# NVM_DIR => already in ~/.bashrc
 # npm
 export NPM_CONFIG_USERCONFIG="$HOME/utils/config/npm/.npmrc"
 
