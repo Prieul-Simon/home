@@ -53,7 +53,7 @@ alias ?tmux:nopop="cheat_tmux_show"
 if test -n "$TMUX_PANE"
     # tmux context
     function __simon_tmux_pop
-        tmux display-popup -w 80% -h 80% fish -i -c '$argv 2>&1 | tr -d "\017" | bat --paging=auto --decorations=never' $argv
+        tmux display-popup -w 80% -h 80% fish -i -c '$argv 2>&1 | tr -d "\017" | batcat --paging=auto --decorations=never' $argv
     end
     alias ?="__simon_tmux_pop ?:nopop"
     alias ?tmux="__simon_tmux_pop ?tmux:nopop"

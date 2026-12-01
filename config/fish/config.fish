@@ -29,10 +29,10 @@ if status is-interactive
         --color header:italic
         --header 'Press CTRL-Y to copy command into clipboard'
     "
-    # Ctrl-T : Paste the selected files and directories onto the command-line (here: use bat for preview)
+    # Ctrl-T : Paste the selected files and directories onto the command-line (here: use batcat for preview, as fzf runs the preview in a non-interactive shell where the `bat` alias does not apply)
     set -gx FZF_CTRL_T_OPTS "
         --walker-skip .git,node_modules,target,dist
-        --preview 'bat -n --color=always {}'
+        --preview 'batcat -n --color=always {}'
         --bind 'ctrl-p:change-preview-window(down|hidden|)'
         --color header:italic
         --header 'Press CTRL-P to toggle preview window'
