@@ -32,6 +32,9 @@ alias prettylog="bun run --bun --no-install pino-pretty"
 # alias tldr-node="$__SIMON_TLDR_NODE_CLIENT"
 alias tree-sitter="bun run --bun --no-install tree-sitter"
 alias leaf="bun run --bun --no-install leaf"
+if command -q pi
+    alias pi="bun run --bun --no-install pi"
+end
 
 ## Local Bun scripts
 alias now-timestamp='$HOME/utils/scripts/bun/timestamp.ts'
