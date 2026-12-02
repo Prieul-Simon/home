@@ -19,3 +19,8 @@ abbr --add ccurl_time                   "curl -i -w '\n\n~~> Time: %{time_total}
 abbr --add ccurl_withheaders            "curl --location --dump-header - "
 abbr --add ccurl_post_json              "curl --request POST --location --dump-header - --header 'Content-Type: application/json' --json '{\"foo\":\"bar\"}' "
 abbr --add ccurl_post_file_json         "curl --request POST --location --dump-header - --header 'Content-Type: application/json' --data @./myfile.json "
+
+## Pi
+if command -q pi
+    abbr --add piq 'pi --model mistral-small-latest --print'
+end
