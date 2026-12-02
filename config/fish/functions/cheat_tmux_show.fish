@@ -24,6 +24,9 @@ function cheat_tmux_show --description 'Print help for tmux'
  > [pref] _          Split current pane on the bottom
  > [pref] %          Split current pane on the right
 
+"$bold"Panes $normal
+ > [pref] P          Open a floating pane (also called a popup)
+
 "$bold"::-plugin-manager $normal
  > [pref] I          Install plugins and refresh tmux env
  > [pref] U          Update plugins

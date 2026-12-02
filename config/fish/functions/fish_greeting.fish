@@ -30,6 +30,8 @@ function __simon_internal_fish_greeting
                 pokemon_greeting
             case "duck"
                 duck_greeting
+            case "duck_say"
+                duck_say_arg $__SIMON_GREETING_FORCE_MODE_DUCK_SAY
             case "*"
                 echo "[fish_greeting] Unknown __SIMON_GREETING_FORCE_MODE: $__SIMON_GREETING_FORCE_MODE"
         end
@@ -49,4 +51,8 @@ end
 
 function duck_greeting
     fortune -s | cowsay -f duck | lolcat
+end
+
+function duck_say_arg
+    echo $argv | cowsay -f duck | lolcat
 end
