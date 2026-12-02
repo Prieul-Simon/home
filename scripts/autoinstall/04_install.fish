@@ -212,6 +212,7 @@ ln -s --verbose $HOME/utils/scripts/bun/prieul-tunneling.ts $HOME/.local/bin/pri
 echo ''
 echo 'Creating symbolic links towards config...'
 ln -s --verbose $HOME/utils/config/leaf $HOME/.config/ # bind leaf conf directory from this git repo to the expected location
+ln -s --verbose $HOME/utils/config/vim $HOME/.config/  # bind vim conf directory from this git repo to the expected location
 
 ## 80) Install interactive stuff
 echo ''

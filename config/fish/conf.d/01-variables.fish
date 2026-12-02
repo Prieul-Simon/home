@@ -36,6 +36,10 @@ set -gx NPM_CONFIG_USERCONFIG $HOME/utils/config/npm/.npmrc
 set -x NODE_REPL_HISTORY $XDG_STATE_HOME/.node_repl_history
 ## Python
 set -x PYTHON_HISTORY $XDG_STATE_HOME/.python_history # for python >= 3.13 only
+set -x JUPYTER_CONFIG_DIR $XDG_CONFIG_HOME/jupyter
+set -x IPYTHONDIR $XDG_STATE_HOME/ipython
+## Java
+set -x GRADLE_USER_HOME $XDG_DATA_HOME/gradle
 ## wget
 ## https://bug-wget.gnu.narkive.com/BFRYDBtI/wishlist-configure-wget-hsts-by-environment-variable
 set -x WGETRC $XDG_CONFIG_HOME/wget/wgetrc
@@ -46,6 +50,10 @@ set -x DOTNET_CLI_HOME $XDG_DATA_HOME/dotnet
 set -x GNUPGHOME $XDG_DATA_HOME/gnupg
 # Docker
 set -gx DOCKER_CONFIG $XDG_CONFIG_HOME/docker
+# Copilot (which I don't use, thank you VSCode ?)
+set -gx COPILOT_HOME $XDG_STATE_HOME/copilot
+# Claude
+set -gx CLAUDE_CONFIG_DIR $XDG_STATE_HOME/claude
 
 ## Pi
 set -x PI_CODING_AGENT_DIR $XDG_CONFIG_HOME/pi/agent
