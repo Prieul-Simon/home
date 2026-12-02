@@ -1,5 +1,6 @@
 function help.pi() {
     echo "Pi (https://pi.dev)"
+    echo "Docs: https://docs.pi.dev/latest"
     echo "  > cd my/dev/project/repository/"
     echo "  > pi config                                     # edit configuration"
     echo "  > pi --resume                                   # resume a session"
@@ -8,4 +9,9 @@ function help.pi() {
     echo "  > pi --export session.jsonl output.html         # ecport to HTML"
     echo ""
     echo "  > pi update                                     # self update Pi"
+    echo ""
+    echo "  > mkdir -p \$PI_CODING_AGENT_DIR/skills/my-skill"
+    echo "          && echo '---' > \$PI_CODING_AGENT_DIR/skills/my-skill/SKILL.md # add a skill"
+    echo "  > pi --extension ./my-extension.ts              # try an extension"
+    echo "  > pi install npm:@example/pi-tools              # install a package"
 }
