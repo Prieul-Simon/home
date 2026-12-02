@@ -1,0 +1,14 @@
+awk
+bat
+fd
+git-branch
+git-clone
+iconv
+javap
+ln
+mkdir
+pip
+pr
+xxd
+zip
+xsel
